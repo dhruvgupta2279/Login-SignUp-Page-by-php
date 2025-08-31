@@ -1,0 +1,635 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #E8E8E8;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Title */
+.main-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Login Card */
+.login-card {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Signup Card */
+.signup-card {
+    background: white;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #007AFF;
+}
+
+/* Password Hint */
+.password-hint {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #007AFF;
+    color: white;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #0056CC;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #007AFF;
+    border: 1px solid #007AFF;
+}
+
+.btn-outline:hover {
+    background-color: #007AFF;
+    color: white;
+}
+
+.btn-link {
+    background: none;
+    color: #007AFF;
+    text-decoration: none;
+    padding: 0;
+    font-size: 14px;
+}
+
+.btn-link:hover {
+    color: #0056CC;
+}
+
+/* Form Footer */
+.form-footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-footer p {
+    color: #666;
+}
+
+.form-footer a {
+    color: #007AFF;
+    text-decoration: underline;
+}
+
+/* Profile Picture Section */
+.profile-pic-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-pic-preview {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px;
+    border: 3px solid #f0f0f0;
+}
+
+.profile-pic-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Error Message */
+.error-message {
+    color: #dc3545;
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #f8d7da;
+    border-radius: 6px;
+    border: 1px solid #f5c6cb;
+}
+
+/* Dashboard Styles */
+.dashboard-container {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.dashboard-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+/* Profile Section */
+.profile-section {
+    flex: 0 0 300px;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile-picture-container {
+    text-align: center;
+    margin-bottom: 0px;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 0px; /* decreased spacing between avatar and pencil */
+}
+
+.profile-picture {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto;
+    border: 3px solid #f0f0f0;
+    position: relative;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.profile-picture:hover {
+    background-color: #f8f9fa;
+}
+
+.profile-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-picture .edit-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 8px;
+    border-radius: 50%;
+    font-size: 16px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 10;
+}
+
+.profile-picture:hover .edit-icon {
+    opacity: 1;
+}
+
+/* External edit button next to avatar */
+.profile-pic-edit {
+	background: transparent; /* removed background */
+	border: none; /* removed border */
+	cursor: pointer;
+	width: 32px; /* increased from 28px */
+	height: 32px; /* increased from 28px */
+	border-radius: 50%;
+	align-items: center;
+	justify-content: center;
+	margin-left: 0px; /* reduce extra space */
+	position: absolute;
+	right: 50px;
+	bottom: 5px;
+	font-size: 18px; /* increased pencil size */
+}
+
+.profile-pic-edit .pic-edit-icon {
+    font-size: 14px;
+    line-height: 1;
+}
+/* small underline under the pencil to match visual */
+.profile-pic-edit::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -6px;
+    width: 28px;
+    height: 2px;
+    border-radius: 2px;
+}
+
+/* Profile name and email styling similar to mock */
+.profile-info .profile-name {
+    font-size: 28px;
+    font-weight: 700;
+    color: #000;
+    margin-top: 8px;
+    display: block;
+    position: relative; /* allow absolute pencil */
+    text-align: center; /* center only the text */
+}
+
+.profile-info .profile-email {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: px;
+}
+
+/* Level pill style with pencil inside on the right */
+.profile-level {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+    background: lightgray; /* grey background */
+    padding: 5px 10px; /* add padding for clickable area */
+    border-radius: 6px; /* add rounded corners */
+    color: #222;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer; /* ensure it's clickable */
+    transition: background-color 0.3s ease; /* smooth hover effect */
+    position: relative;
+}
+
+.profile-level:hover {
+    background-color: #f8f9fa;
+}
+
+.profile-level .edit-icon {
+    position: absolute;
+    right: 10px;
+    opacity: 1;
+    font-size: 12px; /* decreased size for intermediate pencil */
+}
+
+.profile-level .edit-icon::after {
+    content: '';
+    position: absolute;
+    left: 100%;
+    transform: translateX(-50%);
+    bottom: -6px;
+    width: 24px;
+    height: 2px;
+    border-radius: 2px;
+}
+
+/* Place Share Profile on its own line and add spacing */
+.profile-info .btn.btn-link {
+    display: block;
+    margin: 10px auto 0 auto; /* uniform spacing */
+    width: fit-content;
+}
+
+.profile-info .logout-link {
+    display: block;
+    margin: 10px auto 0 auto; /* same spacing as Share Profile */
+    width: fit-content;
+}
+
+.profile-info h3,
+.profile-info p {
+    margin-bottom: 0; /* we'll control via explicit margins */
+    position: relative;
+}
+
+/* Equal space below level before Share Profile */
+.profile-info .profile-level { margin-bottom: 0px; }
+
+.profile-name {
+    cursor: pointer;
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.profile-name:hover {
+    background-color: #f8f9fa;
+}
+
+.edit-icon {
+    margin-left: 8px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.profile-name:hover .edit-icon,
+.profile-level:hover .edit-icon {
+    opacity: 1;
+}
+
+/* Keep pencil on username always visible */
+.profile-name .edit-icon {
+    opacity: 1; /* always visible */
+    font-size: 14px; /* increased size for better visibility */
+    position: absolute; /* remove from text flow */
+    right: 0; /* keep to the far right of the heading */
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.profile-email {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Posts Section */
+.posts-section {
+    flex: 1;
+    /* Align the add-post card with the top of the profile card by offsetting the left title height */
+    margin-top: 58px;
+}
+
+.posts-section h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.add-post-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.add-post-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.post-content textarea {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+.post-image-section {
+    margin-bottom: 15px;
+}
+
+.image-preview {
+    position: relative;
+    display: inline-block;
+}
+
+.image-preview img {
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: 8px;
+}
+
+.remove-image {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post-actions .btn-primary {
+    width: auto;
+    padding: 10px 20px;
+}
+
+/* Posts Feed */
+.posts-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.post-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.post-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.post-user {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1;
+}
+
+.post-user-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-text {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.delete-post {
+    background: none;
+    border: none;
+    color: #666;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.delete-post:hover {
+    background-color: #f8f9fa;
+    color: #dc3545;
+}
+
+.post-date {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.post-image img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.post-reactions {
+    display: flex;
+    gap: 15px;
+}
+
+.reaction-btn {
+    background: none;
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.reaction-btn:hover {
+    background-color: #f8f9fa;
+}
+
+.reaction-btn.active {
+    background-color: #007AFF;
+    color: white;
+    border-color: #007AFF;
+}
+
+.like-btn.active {
+    background-color: #28a745;
+    border-color: #28a745;
+}
+
+.dislike-btn.active {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+    
+    .profile-section {
+        flex: none;
+        width: 100%;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .post-actions {
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+    
+    .post-actions .btn-primary {
+        width: 100%;
+    }
+}

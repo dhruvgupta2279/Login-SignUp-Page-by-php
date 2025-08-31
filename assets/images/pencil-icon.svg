@@ -1,0 +1,17 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pencil body -->
+  <rect x="2" y="8" width="10" height="2" rx="1" fill="#666"/>
+  
+  <!-- Pencil tip -->
+  <path d="M12 8L14 10L12 12L10 10L12 8Z" fill="#666"/>
+  
+  <!-- Writing line below tip -->
+  <line x1="10" y1="12" x2="14" y2="12" stroke="#666" stroke-width="1"/>
+  
+  <!-- Eraser end -->
+  <rect x="2" y="8" width="2" height="2" rx="0.5" fill="#666"/>
+  <line x1="2" y1="8.5" x2="4" y2="8.5" stroke="white" stroke-width="0.5"/>
+  <line x1="2" y1="9.5" x2="4" y2="9.5" stroke="white" stroke-width="0.5"/>
+</svg>
+
+
